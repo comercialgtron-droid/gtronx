@@ -1,0 +1,5 @@
+{
+  "name": "LaserCalc Pro - CO2 Laser Pricing",
+  "description": "Uma calculadora profissional para precificação de cortes a laser CO2, incluindo custos de material, tempo de máquina, mão de obra e margem de lucro, com assistência inteligente via Gemini.",
+  "requestFramePermissions": []
+}
